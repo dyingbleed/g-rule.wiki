@@ -90,7 +90,7 @@ age.registerFalseUnit(child); // ②
 
 ```
 Context context = new SimpleContext();
-context.put("age", new Integer(22)); // ①
+context.put("age", new Integer(16)); // ①
 ```
 
 ① 向上下文中以 key-value 的方式添加数据
@@ -102,5 +102,5 @@ RuleEngine.getInstance().setEntry(age).run(context);
 
 // output: 
 // 我可以访问成人网站么？
-// 没问题！
+// 还不行！
 ```

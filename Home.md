@@ -75,8 +75,8 @@ public class ChildAction extends AbstractAction {
 
 ```
 Condition age = new AgeCondition();
-adultAction adult = new AdultAction();
-childAction child = new ChildAction();
+Action adult = new AdultAction();
+Action child = new ChildAction();
 
 age.registerTrueUnit(adult); // ①
 age.registerFalseUnit(child); // ②

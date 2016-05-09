@@ -6,8 +6,8 @@ g-rule 支持通过 JSON 配置文件自动装配规则链。下面，在[主页
 
 ```
 Condition age = new AgeCondition();
-adultAction adult = new AdultAction();
-childAction child = new ChildAction();
+Action adult = new AdultAction();
+Action child = new ChildAction();
 
 age.registerTrueUnit(adult);
 age.registerFalseUnit(child);
